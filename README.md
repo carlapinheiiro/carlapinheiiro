@@ -37,7 +37,7 @@ Me chamo Carla Pinheiro, tenho 20 anos e sou de São Luís-MA. Atualmente, estou
     align="left" 
     alt="Pandas" 
     title="Pandas"
-    width="40px" 
+    width="50px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original-wordmark.svg" 
 />
@@ -45,7 +45,7 @@ Me chamo Carla Pinheiro, tenho 20 anos e sou de São Luís-MA. Atualmente, estou
     align="left" 
     alt="Mysql" 
     title="Mysql"
-    width="40px" 
+    width="50px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
 />
@@ -53,7 +53,7 @@ Me chamo Carla Pinheiro, tenho 20 anos e sou de São Luís-MA. Atualmente, estou
     align="left" 
     alt="Numpy" 
     title="Numpy"
-    width="50px" 
+    width="70px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original-wordmark.svg"
 />
@@ -61,7 +61,7 @@ Me chamo Carla Pinheiro, tenho 20 anos e sou de São Luís-MA. Atualmente, estou
     align="left" 
     alt="Apache Airflow" 
     title="Apache Airflow"
-    width="50px" 
+    width="70px" 
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original-wordmark.svg" 
 />
